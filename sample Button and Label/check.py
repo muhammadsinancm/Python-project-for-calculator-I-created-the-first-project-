@@ -1,0 +1,2 @@
+def che():
+    print('fnej')
